@@ -15,5 +15,5 @@ Texter has varied applications including;
 - Expanding boilerplate responses (e.g. tech support responses)
 - Impressing your bewildered co-workers with how quickly you can generate well composed, detailed email responses in the same amount of time it takes them to provide a terse reply... (ok fair enough that last one will suffer editing).
 - Simply regaining 4 days of your life in a year's time.from repetitive typing
-[[Texter Usage]]
+[[Texter Usage|Texter-Usage]]
 [[Texter Technical Details]]

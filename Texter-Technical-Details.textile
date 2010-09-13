@@ -1,0 +1,7 @@
+Directories
+*Bank
+**Enter.csv
+**Space.csv
+*Replacements
+**<numerous ".txt" files>  Naming convention is the Hex ASCII characters in the snippet you are expanding
+*Bundles

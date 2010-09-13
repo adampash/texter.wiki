@@ -17,3 +17,4 @@ Texter has varied applications including;
 - Simply regaining 4 days of your life in a year's time.from repetitive typing
 [[Texter Usage|texter-usage]]
 [[Texter Technical Details]]
+[[Texter FAQ]]
